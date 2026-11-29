@@ -14,6 +14,11 @@ npm run build      # output in dist/
 npm run preview    # check the build locally
 ```
 
+## Hosting / Live deployment
+> **Live on Vercel** using the Vercel account **hnsingh.career@gmail.com**.
+> Log in to Vercel with this email to manage the domain, deployments and settings.
+> (Search keywords: vercel, hosting, deployed, live, account)
+
 ## Deploy
 Upload `dist/` to any static host. SPA routing is already configured for
 Netlify (`public/_redirects`) and Vercel (`vercel.json`). For Apache/cPanel
